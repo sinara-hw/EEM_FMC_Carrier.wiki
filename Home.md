@@ -15,4 +15,4 @@ he initial spec:
 * clock input SMA
 * simple clock distribution (assembly variant based)
 
-![](https://user-images.githubusercontent.com/4325054/131117530-fc3c8005-362f-4c41-961f-3929bfe916f7.png)
+![](https://user-images.githubusercontent.com/4325054/194139995-0366cb4f-b21d-40b4-b8f5-53af8b003783.jpg)
